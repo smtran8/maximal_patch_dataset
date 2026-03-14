@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+#We will only push the output, not the original data
+hest_env/
+**/data/
+*.h5ad
+*.tif
+*.zip
+.DS_Store

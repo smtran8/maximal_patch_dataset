@@ -14,7 +14,7 @@ def download_hest1k_sample(sample_ids: list, base_dir: str):
         sample_ids: list of sample ids to download
         local_dir: local directory to save the downloaded files
     """
-  
+
     for id in sample_ids:
         local_dir = os.path.join(base_dir, id)
         os.makedirs(local_dir, exist_ok=True)

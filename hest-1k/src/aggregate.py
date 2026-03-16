@@ -93,17 +93,17 @@ def build_final_output(df_spots: pd.DataFrame, labels: pd.Series, output_dir: st
     
     #Label Distribution Summary
     #print("\n=== LABEL DISTRIBUTION ===")
-    na_count = final_df['labels'].apply(lambda x: x == ['NA']).sum()#Note that if we put 'N/A', it will be 0 for NA because we already defined it as lists
-    labeled_count = final_df['labels'].apply(lambda x: x != ['NA']).sum()
+    #na_count = final_df['labels'].apply(lambda x: x == ['NA']).sum()#Note that if we put 'N/A', it will be 0 for NA because we already defined it as lists
+    #labeled_count = final_df['labels'].apply(lambda x: x != ['NA']).sum()
     #print(f"N/A spots: {na_count} ({na_count/len(final_df)*100:.1f}%)")
     #print(f"Labeled spots: {labeled_count} ({labeled_count/len(final_df)*100:.1f}%)")
     
     #Classes Breakdown:
-    class_counts = {}
-    for label in final_df['labels']:
-        if label != ['NA']:
-            for cls in label:
-                class_counts[cls] = class_counts.get(cls, 0) + 1
+    #class_counts = {}
+    #for label in final_df['labels']:
+        #if label != ['NA']:
+            #for cls in label:
+                #class_counts[cls] = class_counts.get(cls, 0) + 1
     
     #print("\nClass breakdown:")
     #for cls, count in sorted(class_counts.items(), key=lambda x: x[1], reverse=True):
@@ -117,9 +117,10 @@ def build_final_output(df_spots: pd.DataFrame, labels: pd.Series, output_dir: st
     print(f"\nCSV saved to: {csv_path}")
     
     #Save as .h5ad:
-    gene_cols = [col for col in final_df.columns if col not in ['x', 'y', 'labels']]
+    #What if some genes are named 'x' or 'y'? => Slicing
+    gene_cols = final_df.columns[2:-1].tolist()
     expression_matrix = csr_matrix(final_df[gene_cols].values)
-    adata_out = sc.AnnData(X=expression_matrix)
+    adata_out = sc.AnnData(X=expression_matrix)# In cancer_genetically_modified, we have 48 duplicate genes, so we have to handle this
     adata_out.var_names = gene_cols
     adata_out.obsm['spatial'] = final_df[['x', 'y']].values
     adata_out.obs['labels'] = labels.apply(str).values #Note that some labels are lists; some are just strings 'NA' => Convert all to lists

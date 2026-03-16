@@ -23,7 +23,7 @@ DISEASE_FOLDER_MAP = {
     'Treated': 'Treated',
     'Tumor': 'Tumor',
     'Genetically modified': 'Genetically modified',
-    'Cancer/Genetically modified': 'Cancer/Genetically modified' 
+    'Cancer/Genetically modified': 'Cancer_Genetically_Modified' #Change folder name for better control
 }
 
 def push_to_huggingface(local_path: str, repo_path: str):

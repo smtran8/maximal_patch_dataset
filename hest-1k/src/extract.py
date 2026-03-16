@@ -7,27 +7,55 @@ def load_st_data(h5ad_path: str):
     print(f"Loading data from {h5ad_path}...")
     adata = sc.read_h5ad(h5ad_path)
     print(f"Loaded: {adata.n_obs} spots x {adata.n_vars} genes")
-    
+    # --- Spatial Coordinates ---
     coords = adata.obsm['spatial']
     coords_df = pd.DataFrame(coords, columns=['x', 'y'])
-    
+    # --- Gene Expression Matrix ---
     if issparse(adata.X):
         expression_matrix = adata.X.toarray()
     else:
         expression_matrix = adata.X
+    # --- Deduplicate Gene Names ---
+    var_names = adata.var_names.tolist()
+    #Handle duplicate genes
+    if len(var_names) != len(set(var_names)):
+        duplicate_count = len(var_names) - len(set(var_names))
+        print(f"Warning: Found {duplicate_count} duplicate gene names - applying suffix deduplication...")
         
+        seen = {}
+        unique_names = []
+        for name in var_names:
+            if name in seen:
+                seen[name] += 1
+                unique_names.append(f"{name}_{seen[name]}")#Rename the duplicate by adding numbers; for example: X, X_1, X_2 
+            else:
+                seen[name] = 0
+                unique_names.append(name)
+        var_names = unique_names
+        print(f"Deduplication complete. Gene names are now unique.")
+    # --- Sanity Check Before Building DataFrame ---
+    assert len(var_names) == expression_matrix.shape[1], \
+        f"Mismatch: {len(var_names)} gene names vs {expression_matrix.shape[1]} expression columns"
+    assert len(coords_df) == expression_matrix.shape[0], \
+        f"Mismatch: {len(coords_df)} spots in coordinates vs {expression_matrix.shape[0]} spots in expression matrix"
+    
+    # --- Build Expression DataFrame ---
     expression_df = pd.DataFrame(
         expression_matrix,
-        columns=adata.var_names
+        columns=var_names
     )
     
+    # --- Concatenate ---
     result_df = pd.concat([coords_df, expression_df], axis=1)
+    result_df = result_df.reset_index(drop=True)
     
+    # --- Final Sanity Check ---
+    assert result_df.shape == (adata.n_obs, adata.n_vars + 2), \
+        f"Final shape mismatch: got {result_df.shape}, expected ({adata.n_obs}, {adata.n_vars + 2})"
     print(f"Extraction complete. Matrix shape: {result_df.shape}")
-    #print(f"Columns: x, y + {len(adata.var_names)} genes")
+    #print(f"Columns: x, y + {len(var_names)} genes")
     
     return result_df
-
 
 def get_spot_radius(h5ad_path:str):
     adata = sc.read_h5ad(h5ad_path)

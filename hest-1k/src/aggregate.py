@@ -93,8 +93,8 @@ def build_final_output(df_spots: pd.DataFrame, labels: pd.Series, output_dir: st
     
     #Label Distribution Summary
     print("\n=== LABEL DISTRIBUTION ===")
-    na_count = final_df['labels'].apply(lambda x: x == ['N/A']).sum()#Note that if we put 'N/A', it will be 0 for NA because we already defined it as lists
-    labeled_count = final_df['labels'].apply(lambda x: x != ['N/A']).sum()
+    na_count = final_df['labels'].apply(lambda x: x == ['NA']).sum()#Note that if we put 'N/A', it will be 0 for NA because we already defined it as lists
+    labeled_count = final_df['labels'].apply(lambda x: x != ['NA']).sum()
     print(f"N/A spots: {na_count} ({na_count/len(final_df)*100:.1f}%)")
     print(f"Labeled spots: {labeled_count} ({labeled_count/len(final_df)*100:.1f}%)")
     

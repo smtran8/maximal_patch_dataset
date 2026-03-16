@@ -22,10 +22,13 @@ def download_hest1k_sample(sample_ids: list, base_dir: str):
             
         snapshot_download(
         repo_id = "MahmoodLab/hest",
-        allow_patterns = [f"*{id}[_.]**"],
+        allow_patterns=[
+                f"st/{id}.*",           # st/ folder
+                f"cellvit_seg/{id}_cellvit_seg.*",  # cellvit_seg/ folder
+                f"metadata/{id}.*",     # metadata/ folder
+            ],#Only allow the data we need => save time and space 
         local_dir = local_dir,
         repo_type = "dataset",
-        ignore_patterns=["*.tif", "*.btif"]
     )
     print(f"Download {id} completed")
     

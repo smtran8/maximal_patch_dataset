@@ -79,7 +79,7 @@ def aggregate_labels(df_spots: pd.DataFrame, nuclei: pd.DataFrame, radius:float)
             print(f"Processed {i + 1}/{total_spots} spots...")
             
     print(f"Aggregation complete. NA count: {na_count}, Tie count: {tie_count}")
-    print(f"Single label spots: {total_spots - na_count - tie_count}")
+    #print(f"Single label spots: {total_spots - na_count - tie_count}")
             
     return pd.Series(labels, name='labels')   
     
@@ -89,14 +89,14 @@ def build_final_output(df_spots: pd.DataFrame, labels: pd.Series, output_dir: st
     final_df['labels'] = labels.values 
     print(f"Final matrix shape: {final_df.shape}")
     
-    print(f"Columns: {list(final_df.columns[:5])} ... {list(final_df.columns[-3:])}")
+    #print(f"Columns: {list(final_df.columns[:5])} ... {list(final_df.columns[-3:])}")
     
     #Label Distribution Summary
-    print("\n=== LABEL DISTRIBUTION ===")
+    #print("\n=== LABEL DISTRIBUTION ===")
     na_count = final_df['labels'].apply(lambda x: x == ['NA']).sum()#Note that if we put 'N/A', it will be 0 for NA because we already defined it as lists
     labeled_count = final_df['labels'].apply(lambda x: x != ['NA']).sum()
-    print(f"N/A spots: {na_count} ({na_count/len(final_df)*100:.1f}%)")
-    print(f"Labeled spots: {labeled_count} ({labeled_count/len(final_df)*100:.1f}%)")
+    #print(f"N/A spots: {na_count} ({na_count/len(final_df)*100:.1f}%)")
+    #print(f"Labeled spots: {labeled_count} ({labeled_count/len(final_df)*100:.1f}%)")
     
     #Classes Breakdown:
     class_counts = {}
@@ -105,9 +105,9 @@ def build_final_output(df_spots: pd.DataFrame, labels: pd.Series, output_dir: st
             for cls in label:
                 class_counts[cls] = class_counts.get(cls, 0) + 1
     
-    print("\nClass breakdown:")
-    for cls, count in sorted(class_counts.items(), key=lambda x: x[1], reverse=True):
-        print(f"  {cls}: {count} spots ({count/labeled_count*100:.1f}%)")
+    #print("\nClass breakdown:")
+    #for cls, count in sorted(class_counts.items(), key=lambda x: x[1], reverse=True):
+        #print(f"  {cls}: {count} spots ({count/labeled_count*100:.1f}%)")
         
         
     #Save as CSV:
@@ -144,8 +144,8 @@ if __name__ == "__main__":
     final_df = build_final_output(df_spots, labels, OUTPUT_DIR, SAMPLE_ID)
     
     print(f"Saved final output to {OUTPUT_DIR}")
-    print("\nData Check")
-    print("\nCheck first x,y coordinates and a couple of genes")
-    print(final_df.iloc[:5, :5])
-    print("\nCheck labels and coordinates for a few random spots")
-    print(final_df[['x', 'y', 'labels']].iloc[3400:3410])
+    #print("\nData Check")
+    #print("\nCheck first x,y coordinates and a couple of genes")
+    #print(final_df.iloc[:5, :5])
+    #print("\nCheck labels and coordinates for a few random spots")
+    #print(final_df[['x', 'y', 'labels']].iloc[3400:3410])

@@ -24,7 +24,7 @@ def load_st_data(h5ad_path: str):
     result_df = pd.concat([coords_df, expression_df], axis=1)
     
     print(f"Extraction complete. Matrix shape: {result_df.shape}")
-    print(f"Columns: x, y + {len(adata.var_names)} genes")
+    #print(f"Columns: x, y + {len(adata.var_names)} genes")
     
     return result_df
 

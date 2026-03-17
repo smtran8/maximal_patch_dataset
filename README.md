@@ -3,7 +3,7 @@ Dataset storage for Research Paper: Maximal Common Patch Gene Set Problem - Marc
    - Data already had spatial coordinates and gene expression values; however, the labels need to be extracted through each nucleus classes that form a spatial spot.
    - Strategy: Even if they do not have label per spot, they DO have label per nucleus that creates that spot. Nucleus is stored inside folder cellvit_seq when download the input data.<br/>
    <br/>
-   +Each nucelus is devided into 5 classes: Neoplastic Epithelial (Referred by the dataset as Neoplastic), Non-Neoplastic Epithelial (Referred by the dataset as Epithelial), Stromal (Referred by the dataset as Connective), Inflammatory (kept in dataset) and Necrotic (Referred as Dead in the dataset). <br/>
+   +Each nucelus is devided into 5 classes: Neoplastic Epithelial (Referred by the dataset as Neoplastic), Non-Neoplastic Epithelial (Referred by the dataset as Epithelial), Stromal (Referred by the dataset as Connective), Inflammatory (kept in dataset) and Necrotic (Referred as Dead in the dataset). As agreed, we would take one label per spot; so the label with the highest number of nucleus in a spot will become the label of that spot<br/>
    <br/>
    - In this dataset, each spatial spot is represented by a specific radius (call this r), calculated by nano-meters; r could vary based on the technology (Vissium, Xenium) for example <br/>
    + Within a given radius, there would be a number of nucleus that form a spot => The label of nucleus should be the label of spots that we need. <br/>

@@ -1,1 +1,1 @@
-print("Test Hipergator sucessfully")
+print("Test Hipergator successfully")

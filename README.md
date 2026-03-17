@@ -1,3 +1,16 @@
 Dataset storage for Research Paper: Maximal Common Patch Gene Set Problem - March 2026
 1. HEST-1K: https://huggingface.co/datasets/MahmoodLab/hest
    - Data already had spatial coordinates and gene expression values; however, the labels need to be extracted through each nucleus classes that form a spatial spot.
+   - Strategy: Even if they do not have label per spot, they DO have label per nucleus that creates that spot. Nucleus is stored inside folder cellvit_seq when download the input data.<br/>
+   <br/>
+   +Each nucelus is devided into 5 classes: Neoplastic Epithelial (Referred by the dataset as Neoplastic), Non-Neoplastic Epithelial (Referred by the dataset as Epithelial), Stromal (Referred by the dataset as Connective), Inflammatory (kept in dataset) and Necrotic (Referred as Dead in the dataset). <br/>
+   <br/>
+   - In this dataset, each spatial spot is represented by a specific radius (call this r), calculated by nano-meters; r could vary based on the technology (Vissium, Xenium) for example <br/>
+   + Within a given radius, there would be a number of nucleus that form a spot => The label of nucleus should be the label of spots that we need. <br/>
+   + Therefore, for every spots in a sample, I take their spatial coordinates (x,y) and the given radius (r), I can easily find all the nuclei within that spot range, by setting their distance < radius. <br/>
+   + For a sample, my final output would be a .h5ad file that has spatial coordinates, gene expressions and lastly, another column with labels. To access this, simply use: <br/>
+   adata_out.obs['labels'] (#With adata_out being the file .h5ad)
+<br/>
+I repeat the same process for all 1276 samples (or ST profiles). However since for each sample the final output would be around 10-20MB, I have to use Hugging Face to store the dataset. It can be accessed at: <br/>
+
+https://huggingface.co/datasets/smtran8/hest-1k-labeled

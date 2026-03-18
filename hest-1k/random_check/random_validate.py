@@ -122,4 +122,4 @@ def validate_sample(h5ad_path: str):
 
 
 if __name__ == "__main__":
-    validate_sample("hest-1k/random_check/MISC30_final.h5ad")
+    validate_sample("hest-1k/random_check/MISC30_final.h5ad")#In the treated folder 

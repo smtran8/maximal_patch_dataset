@@ -87,7 +87,7 @@ def process_sample(sample_id: str, disease_folder: str):
     print(f"\n{sample_id} complete!")
     
     
-def run_pipeline(disease_states: list):
+def run_pipeline(disease_states: list, start_from: int = 0):
     """
     Run the full pipeline for all samples matching the given disease states.
     
@@ -101,8 +101,11 @@ def run_pipeline(disease_states: list):
     
     # Filter by disease state
     filtered_df = meta_df[meta_df['disease_state'].isin(disease_states)]
+    filtered_df = filtered_df.reset_index(drop=True)
     print(f"Found {len(filtered_df)} samples for disease states: {disease_states}")
-    
+    if (start_from > 0):
+        print(f"Resuming from sample index {start_from} ({filtered_df.loc[start_from, 'id']})")
+        filtered_df = filtered_df.iloc[start_from:]
     # Track progress
     total = len(filtered_df)
     completed = []

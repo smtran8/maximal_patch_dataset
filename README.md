@@ -14,3 +14,5 @@ Dataset storage for Research Paper: Maximal Common Patch Gene Set Problem - Marc
 I repeat the same process for all 1276 samples (or ST profiles). However since for each sample the final output would be around 10-20MB, I have to use Hugging Face to store the dataset. It can be accessed at: <br/>
 
 https://huggingface.co/datasets/smtran8/hest-1k-labeled
+
+Tasks: Find cancer distribution, for example kindey or breast cancer => How many percent; for each type, decide whatever technology they are having. Check 8.1, 8.2, 8.3 => We think they are supposed to find patches => Check if they do have this?

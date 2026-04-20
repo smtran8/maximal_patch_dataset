@@ -19,8 +19,8 @@ Tasks: Find cancer distribution, for example kindey or breast cancer => How many
 
 https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.community.louvain.louvain_communities.html
 
-April 19th Update: Run Leiden Algorithm + Convex Polygon algorithm on 10 samples in breast cancer.
-Breast Cancer - IDC - Spatial Transcriptomics (2016 method): SPA100 and SPA101
-Breast Cancer - IDC - Visium: TENX 13 and TENX14
-Breast Cancer - IDC - Visium HD: TENX161 and TENX162
-Breast Cancer - IDC - Xenium: TENX191 and TENX192
+April 19th Update: Run Leiden Algorithm + Convex Polygon algorithm on 10 samples in breast cancer. <br/>
+Breast Cancer - IDC - Spatial Transcriptomics (2016 method): SPA100 and SPA101 <br/>
+Breast Cancer - IDC - Visium: TENX 13 and TENX14 <br/>
+Breast Cancer - IDC - Visium HD: TENX161 and TENX162 <br/>
+Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>

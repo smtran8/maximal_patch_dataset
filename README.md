@@ -18,3 +18,9 @@ https://huggingface.co/datasets/smtran8/hest-1k-labeled
 Tasks: Find cancer distribution, for example kindey or breast cancer => How many percent; for each type, decide whatever technology they are having. Check 8.1, 8.2, 8.3 => We think they are supposed to find patches => Check if they do have this?
 
 https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.community.louvain.louvain_communities.html
+
+April 19th Update: Run Leiden Algorithm + Convex Polygon algorithm on 10 samples in breast cancer. <br/>
+Breast Cancer - IDC - Spatial Transcriptomics (2016 method): SPA100 and SPA101 <br/>
+Breast Cancer - IDC - Visium: TENX 13 and TENX14 <br/>
+Breast Cancer - IDC - Visium HD: TENX161 and TENX162 <br/>
+Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>

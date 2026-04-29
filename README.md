@@ -24,3 +24,5 @@ Breast Cancer - IDC - Spatial Transcriptomics (2016 method): SPA100 and SPA101 <
 Breast Cancer - IDC - Visium: TENX 13 and TENX14 <br/>
 Breast Cancer - IDC - Visium HD: TENX161 and TENX162 <br/>
 Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
+
+ <br/> New task: Find research papers about methods of selecting genes from ST data (describe some possible diseases) - PubMed and Google Scholar

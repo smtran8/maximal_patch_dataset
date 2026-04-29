@@ -212,3 +212,4 @@ hest_env/
 *.tif
 *.zip
 .DS_Store
+hest_new_env/

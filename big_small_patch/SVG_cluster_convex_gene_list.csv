@@ -1,98 +1,98 @@
-Name,Publication Count,Diseases Related
-ABCC11,3,"Leukopenia, EAR WAX, WET/DRY"
-ACTA2,305,"Multisystemic smooth muscle dysfunction syndrome (disorder), Aortic Aneurysm, Thoracic, Familial thoracic aortic aneurysm and aortic dissection"
-ACTG2,98,"Megacystis microcolon intestinal hypoperistalsis syndrome, Intestinal Pseudo-Obstruction, Visceral Myopathy, Familial"
-ADAM9,23,"Cone-Rod Dystrophies, CONE-ROD DYSTROPHY 9, Prostatic Neoplasms"
-AGR3,0,Not found
-AIF1,25,"Diabetes Mellitus, Insulin-Dependent, Parkinson Disease, Lewy Body Disease"
-ANKRD30A,18,"Malignant neoplasm of breast, Breast Cancer, Familial"
-AQP1,54,"Pulmonary arterial hypertension, Spinal Cord Injuries, Hypertensive disease"
-AQP3,27,"Squamous cell carcinoma, Malignant neoplasm of urinary bladder, Skin Neoplasms"
-AR,6436,"Androgen-Insensitivity Syndrome, Bulbo-Spinal Atrophy, X-Linked, Reifenstein Syndrome"
-CCDC6,62,"Papillary thyroid carcinoma, Alzheimer's Disease, Differentiated Thyroid Gland Carcinoma"
-CCDC80,3,"Dermatitis, Atopic, Chemical and Drug Induced Liver Injury"
-CCND1,2277,"Liver carcinoma, Mantle cell lymphoma, Multiple Myeloma"
-CD4,10,"OKT4 EPITOPE DEFICIENCY, IMMUNODEFICIENCY 79, Muscular Dystrophy, Duchenne"
-CD68,43,"Obesity, Arthritis, Psoriatic, Kidney Failure, Chronic"
-CD9,30,"Leukemia, Myelocytic, Acute, Non-Small Cell Lung Carcinoma, Glioblastoma"
-CD93,1,Colorectal Carcinoma
-CDH1,5336,"Malignant neoplasm of ovary, Malignant neoplasm of breast, ovarian neoplasm"
-CEACAM6,3,"Cystic Fibrosis, Parkinson Disease"
-CENPF,35,"Jejunal Atresia with Microcephaly and Ocular Anomalies, Liver carcinoma, Other specified congenital malformation syndromes, not elsewhere classified in ICD10CM"
-CLIC6,0,Myoepithelioma
-CRISPLD2,3,"Lung diseases, Neurotoxicity Syndromes, Liver diseases"
-CTTN,23,"Squamous cell carcinoma, Leukoplakia, Monoarticular juvenile rheumatoid arthritis"
-CXCL12,392,"Breast Carcinoma, Diabetes Mellitus, Insulin-Dependent, Liver carcinoma"
-CXCR4,661,"WHIM syndrome, Mammary Neoplasms, Rheumatoid Arthritis"
-DSC2,343,"Arrhythmogenic Right Ventricular Dysplasia, Arrhythmogenic Right Ventricular Dysplasia, Familial, 11, Cardiomyopathy, Dilated"
-DSP,1184,"Cardiomyopathy dilated with woolly hair and keratoderma, Arrhythmogenic Right Ventricular Dysplasia, Cardiomyopathy, Dilated"
-DST,71,"Hereditary sensory and autonomic neuropathy type 6, Epidermolysis Bullosa Simplex, Multiple Sclerosis"
-EIF4EBP1,15,"Leukemia, Myelocytic, Acute, Kidney Neoplasm, Mantle cell lymphoma"
-ENAH,5,"Malignant neoplasm of stomach, Leukemia, Myelocytic, Acute, Malignant neoplasm of body of stomach"
-EPCAM,508,"Lynch Syndrome, Congenital epithelial dysplasia of intestine (disorder), Carcinoma"
-ERBB2,4244,"Mammary Neoplasms, Non-Small Cell Lung Carcinoma, ovarian neoplasm"
-ESR1,12527,"Mammary Neoplasms, Obesity, Malignant neoplasm of breast"
-FAM107B,0,Not found
-FASN,153,"Obesity, Liver carcinoma, melanoma"
-FBLN1,12,"Synpolydactyly 2, Endometriosis, Fibulin 1-related developmental delay, central nervous system anomaly, syndactyly syndrome (disorder)"
-FCER1G,2,No disease found
-FCGR3A,290,"Rheumatoid Arthritis, Immune thrombocytopenic purpura, Lupus Erythematosus, Systemic"
-FLNB,108,"SPONDYLOCARPOTARSAL SYNOSTOSIS SYNDROME, Larsen syndrome, Atelosteogenesis, type 1"
-FOXA1,239,"Non-Small Cell Lung Carcinoma, Malignant neoplasm of breast, Adenocarcinoma of lung (disorder)"
-GATA3,453,"Barakat syndrome, Malignant neoplasm of breast, Hypoparathyroidism"
-GJB2,2687,"Deafness, Autosomal Recessive 1A, Senter syndrome, Mutilating keratoderma"
-HMGA1,27,"Diabetes Mellitus, Non-Insulin-Dependent, leiomyosarcoma, Schizophrenia"
-KRT14,298,"Epidermolysis Bullosa Simplex, Naegeli syndrome, Dermatopathia pigmentosa reticularis"
-KRT5,338,"Epidermolysis Bullosa Simplex, Dowling-Degos Disease, Epidermolysis bullosa simplex with mottled pigmentation"
-KRT6B,44,"Pachyonychia Congenita, Pachyonychia Congenita, Type 2, PACHYONYCHIA CONGENITA 4"
-KRT7,38,"Renal Cell Carcinoma, Primary Biliary Cholangitis, Oxyphilic Adenoma"
-KRT8,28,"Liver Cirrhosis, Liver Failure, Acute, Mammary Neoplasms"
-LARS,0,Not found
-LRRC15,0,Not found
-LUM,10,"Coronary Arteriosclerosis, Muscular Dystrophy, Facioscapulohumeral, Liver Cirrhosis"
-LYZ,28,"Amyloidosis, familial visceral, ALys amyloidosis, AMYLOIDOSIS, HEREDITARY SYSTEMIC 5"
-MDM2,408,"melanoma, Non-Small Cell Lung Carcinoma, Mammary Neoplasms"
-MLPH,15,"GRISCELLI SYNDROME, TYPE 3"
-MMP2,902,"TORG-WINCHESTER SYNDROME, Hypertensive disease, Liver carcinoma"
-MYBPC1,35,"CONGENITAL MYOPATHY 16, ARTHROGRYPOSIS, DISTAL, TYPE 1B, Distal arthrogryposis syndrome"
-MYLK,154,"Familial thoracic aortic aneurysm and aortic dissection, Acute Lung Injury, Asthma"
-MYO5B,102,"Microvillus inclusion disease, Cholestasis, progressive familial intrahepatic 1, Progressive intrahepatic cholestasis (disorder)"
-NARS,0,Not found
-NOSTRIN,0,Not found
-OPRPN,0,Not found
-PCLAF,13,Liver carcinoma
-PDGFRA,848,"Gastrointestinal Stromal Tumors, Eosinophilia, leukemia"
-PDGFRB,246,"Penttinen-Aula syndrome, Infantile myofibromatosis, Kosaki overgrowth syndrome"
-PECAM1,64,"Coronary Arteriosclerosis, Myocardial Infarction, Myocardial Ischemia"
-PGR,428,"Endometriosis, Meningioma, Mammary Neoplasms"
-POSTN,11,"Bronchopulmonary Dysplasia, Colorectal Neoplasms, Liver Cirrhosis"
-PTN,10,"Carcinoma, Adrenocortical carcinoma, Malignant epithelioma"
-PTPRC,133,"Severe Combined Immunodeficiency, Multiple Sclerosis, Rheumatoid Arthritis"
-QARS,0,Not found
-RAB30,0,Not found
-RUNX1,1450,"Platelet Disorder, Familial, with Associated Myeloid Malignancy, Leukemia, Myelocytic, Acute, Thrombocytopenia"
-S100A14,0,Not found
-S100A4,32,"melanoma, Keloid, Colonic Neoplasms"
-SCD,173,"Fatty Liver, Obesity, Impaired glucose tolerance (disorder)"
-SEC11C,0,Not found
-SERHL2,0,Not found
-SERPINA3,26,"Chronic Obstructive Airway Disease, Prostatic Neoplasms, Cystic Fibrosis"
-SFRP1,49,"Mammary Neoplasms, Liver carcinoma, Colorectal Neoplasms"
-SFRP4,22,"Pyle metaphyseal dysplasia, Diabetes Mellitus, Non-Insulin-Dependent, Chondrodysplasia Calcificans Metaphysealis"
-SH3YL1,0,Not found
-SLC5A6,22,"SODIUM-DEPENDENT MULTIVITAMIN TRANSPORTER DEFICIENCY, PERIPHERAL MOTOR NEUROPATHY, CHILDHOOD-ONSET, BIOTIN-RESPONSIVE, Genetic neurodegenerative disease"
-SMS,72,"INTELLECTUAL DEVELOPMENTAL DISORDER, X-LINKED, SYNDROMIC, SNYDER-ROBINSON TYPE, Intellectual Disability, Anxiety Disorders"
-SQLE,0,Not found
-SRPK1,0,Not found
-TACSTD2,42,"Corneal dystrophy, Lattice type 3, Hereditary corneal dystrophy, Corneal dystrophy"
-TCIM,2,Liver carcinoma
-TMEM147,11,"NEURODEVELOPMENTAL DISORDER WITH FACIAL DYSMORPHISM, ABSENT LANGUAGE, AND PSEUDO-PELGER-HUET ANOMALY, Non-specific syndromic intellectual disability, Severe intellectual disability (disorder)"
-TOMM7,2,GARG-MISHRA PROGEROID SYNDROME
-TOP2A,133,"Liver carcinoma, Adenocarcinoma of lung (disorder), Mammary Neoplasms"
-TPD52,3,"Prostatic Neoplasms, Neoplasm Recurrence, Local"
-TRAC,9,"IMMUNODEFICIENCY 7, Leukopenia, T-cell receptor alpha-beta-positive T-cell deficiency"
-TRAF4,1,Brain Injuries
-TRAPPC3,0,Bardet-Biedl Syndrome
-VOPP1,1,"Leukemia, Myelocytic, Acute"
-ZEB2,270,"Mowat-Wilson syndrome, Hirschsprung Disease, Intellectual Disability"
-ZNF562,0,Not found
+Name,Publication Count,Diseases Related,p_value
+ABCC11,3,"Leukopenia, EAR WAX, WET/DRY",0.0018070057964796327
+ACTA2,305,"Multisystemic smooth muscle dysfunction syndrome (disorder), Aortic Aneurysm, Thoracic, Familial thoracic aortic aneurysm and aortic dissection",0.003639849899906511
+ACTG2,98,"Megacystis microcolon intestinal hypoperistalsis syndrome, Intestinal Pseudo-Obstruction, Visceral Myopathy, Familial",0.009669952299081075
+ADAM9,23,"Cone-Rod Dystrophies, CONE-ROD DYSTROPHY 9, Prostatic Neoplasms",0.01096134496611334
+AGR3,0,Not found,0.012129145953364895
+AIF1,25,"Diabetes Mellitus, Insulin-Dependent, Parkinson Disease, Lewy Body Disease",0.041511303631792784
+ANKRD30A,18,"Malignant neoplasm of breast, Breast Cancer, Familial",0.00022037263820684494
+AQP1,54,"Pulmonary arterial hypertension, Spinal Cord Injuries, Hypertensive disease",0.0389252239221658
+AQP3,27,"Squamous cell carcinoma, Malignant neoplasm of urinary bladder, Skin Neoplasms",0.005227915678621908
+AR,6436,"Androgen-Insensitivity Syndrome, Bulbo-Spinal Atrophy, X-Linked, Reifenstein Syndrome",0.03938608380036479
+CCDC6,62,"Papillary thyroid carcinoma, Alzheimer's Disease, Differentiated Thyroid Gland Carcinoma",0.015109986535374098
+CCDC80,3,"Dermatitis, Atopic, Chemical and Drug Induced Liver Injury",0.013692545274220924
+CCND1,2277,"Liver carcinoma, Mantle cell lymphoma, Multiple Myeloma",0.004333797353502922
+CD4,10,"OKT4 EPITOPE DEFICIENCY, IMMUNODEFICIENCY 79, Muscular Dystrophy, Duchenne",0.047920421909461886
+CD68,43,"Obesity, Arthritis, Psoriatic, Kidney Failure, Chronic",0.04505416507087645
+CD9,30,"Leukemia, Myelocytic, Acute, Non-Small Cell Lung Carcinoma, Glioblastoma",0.0317618681823062
+CD93,1,Colorectal Carcinoma,0.04666580888865457
+CDH1,5336,"Malignant neoplasm of ovary, Malignant neoplasm of breast, ovarian neoplasm",0.018397717568711336
+CEACAM6,3,"Cystic Fibrosis, Parkinson Disease",0.014977960187012695
+CENPF,35,"Jejunal Atresia with Microcephaly and Ocular Anomalies, Liver carcinoma, Other specified congenital malformation syndromes, not elsewhere classified in ICD10CM",0.019912851222320338
+CLIC6,0,Myoepithelioma,0.00016300580435080203
+CRISPLD2,3,"Lung diseases, Neurotoxicity Syndromes, Liver diseases",0.045897512093391435
+CTTN,23,"Squamous cell carcinoma, Leukoplakia, Monoarticular juvenile rheumatoid arthritis",0.012423216790454439
+CXCL12,392,"Breast Carcinoma, Diabetes Mellitus, Insulin-Dependent, Liver carcinoma",0.0021859953499037132
+CXCR4,661,"WHIM syndrome, Mammary Neoplasms, Rheumatoid Arthritis",0.031077808058412426
+DSC2,343,"Arrhythmogenic Right Ventricular Dysplasia, Arrhythmogenic Right Ventricular Dysplasia, Familial, 11, Cardiomyopathy, Dilated",0.018598110594797657
+DSP,1184,"Cardiomyopathy dilated with woolly hair and keratoderma, Arrhythmogenic Right Ventricular Dysplasia, Cardiomyopathy, Dilated",0.004298100210164191
+DST,71,"Hereditary sensory and autonomic neuropathy type 6, Epidermolysis Bullosa Simplex, Multiple Sclerosis",0.015216748650045298
+EIF4EBP1,15,"Leukemia, Myelocytic, Acute, Kidney Neoplasm, Mantle cell lymphoma",0.032856813571302546
+ENAH,5,"Malignant neoplasm of stomach, Leukemia, Myelocytic, Acute, Malignant neoplasm of body of stomach",0.0028091107890445555
+EPCAM,508,"Lynch Syndrome, Congenital epithelial dysplasia of intestine (disorder), Carcinoma",0.0015210210368069577
+ERBB2,4244,"Mammary Neoplasms, Non-Small Cell Lung Carcinoma, ovarian neoplasm",0.007399217325105956
+ESR1,12527,"Mammary Neoplasms, Obesity, Malignant neoplasm of breast",0.0012376052080061983
+FAM107B,0,Not found,0.027027410499922744
+FASN,153,"Obesity, Liver carcinoma, melanoma",0.0015074621528141652
+FBLN1,12,"Synpolydactyly 2, Endometriosis, Fibulin 1-related developmental delay, central nervous system anomaly, syndactyly syndrome (disorder)",0.035817050032528996
+FCER1G,2,No disease found,0.014561044823068081
+FCGR3A,290,"Rheumatoid Arthritis, Immune thrombocytopenic purpura, Lupus Erythematosus, Systemic",0.027661723696276397
+FLNB,108,"SPONDYLOCARPOTARSAL SYNOSTOSIS SYNDROME, Larsen syndrome, Atelosteogenesis, type 1",0.0004048565529409798
+FOXA1,239,"Non-Small Cell Lung Carcinoma, Malignant neoplasm of breast, Adenocarcinoma of lung (disorder)",0.001004677928343689
+GATA3,453,"Barakat syndrome, Malignant neoplasm of breast, Hypoparathyroidism",0.00015448284705710247
+GJB2,2687,"Deafness, Autosomal Recessive 1A, Senter syndrome, Mutilating keratoderma",0.024320339521446854
+HMGA1,27,"Diabetes Mellitus, Non-Insulin-Dependent, leiomyosarcoma, Schizophrenia",0.023043171725661615
+KRT14,298,"Epidermolysis Bullosa Simplex, Naegeli syndrome, Dermatopathia pigmentosa reticularis",0.013749982790514204
+KRT5,338,"Epidermolysis Bullosa Simplex, Dowling-Degos Disease, Epidermolysis bullosa simplex with mottled pigmentation",0.030469587903091955
+KRT6B,44,"Pachyonychia Congenita, Pachyonychia Congenita, Type 2, PACHYONYCHIA CONGENITA 4",0.02892072221882447
+KRT7,38,"Renal Cell Carcinoma, Primary Biliary Cholangitis, Oxyphilic Adenoma",0.009278005890685614
+KRT8,28,"Liver Cirrhosis, Liver Failure, Acute, Mammary Neoplasms",0.00453999125705018
+LARS,0,Not found,0.006359070418982982
+LRRC15,0,Not found,0.03313027121005008
+LUM,10,"Coronary Arteriosclerosis, Muscular Dystrophy, Facioscapulohumeral, Liver Cirrhosis",0.0008736611661837035
+LYZ,28,"Amyloidosis, familial visceral, ALys amyloidosis, AMYLOIDOSIS, HEREDITARY SYSTEMIC 5",0.01238623342228573
+MDM2,408,"melanoma, Non-Small Cell Lung Carcinoma, Mammary Neoplasms",0.01374773644646754
+MLPH,15,"GRISCELLI SYNDROME, TYPE 3",0.001168282833536538
+MMP2,902,"TORG-WINCHESTER SYNDROME, Hypertensive disease, Liver carcinoma",0.00827426494550132
+MYBPC1,35,"CONGENITAL MYOPATHY 16, ARTHROGRYPOSIS, DISTAL, TYPE 1B, Distal arthrogryposis syndrome",0.00010706945711969063
+MYLK,154,"Familial thoracic aortic aneurysm and aortic dissection, Acute Lung Injury, Asthma",0.006123620309073874
+MYO5B,102,"Microvillus inclusion disease, Cholestasis, progressive familial intrahepatic 1, Progressive intrahepatic cholestasis (disorder)",0.015088975518624537
+NARS,0,Not found,0.005762395305503376
+NOSTRIN,0,Not found,0.044535261282315886
+OPRPN,0,Not found,0.022962752066574943
+PCLAF,13,Liver carcinoma,0.013379172970382047
+PDGFRA,848,"Gastrointestinal Stromal Tumors, Eosinophilia, leukemia",0.04489618307263965
+PDGFRB,246,"Penttinen-Aula syndrome, Infantile myofibromatosis, Kosaki overgrowth syndrome",0.024744827561732796
+PECAM1,64,"Coronary Arteriosclerosis, Myocardial Infarction, Myocardial Ischemia",0.040917699627350035
+PGR,428,"Endometriosis, Meningioma, Mammary Neoplasms",0.000613298673162066
+POSTN,11,"Bronchopulmonary Dysplasia, Colorectal Neoplasms, Liver Cirrhosis",0.0006816425776673407
+PTN,10,"Carcinoma, Adrenocortical carcinoma, Malignant epithelioma",0.004649840020775731
+PTPRC,133,"Severe Combined Immunodeficiency, Multiple Sclerosis, Rheumatoid Arthritis",0.04198582410913321
+QARS,0,Not found,0.03127545221889627
+RAB30,0,Not found,0.019582114291780583
+RUNX1,1450,"Platelet Disorder, Familial, with Associated Myeloid Malignancy, Leukemia, Myelocytic, Acute, Thrombocytopenia",0.002620741327647891
+S100A14,0,Not found,0.001121132406575187
+S100A4,32,"melanoma, Keloid, Colonic Neoplasms",0.03484768440864783
+SCD,173,"Fatty Liver, Obesity, Impaired glucose tolerance (disorder)",0.003668274790067594
+SEC11C,0,Not found,0.013264716862406045
+SERHL2,0,Not found,0.04044669116957145
+SERPINA3,26,"Chronic Obstructive Airway Disease, Prostatic Neoplasms, Cystic Fibrosis",0.00011392785911823466
+SFRP1,49,"Mammary Neoplasms, Liver carcinoma, Colorectal Neoplasms",0.011406140900575235
+SFRP4,22,"Pyle metaphyseal dysplasia, Diabetes Mellitus, Non-Insulin-Dependent, Chondrodysplasia Calcificans Metaphysealis",0.005805417656278622
+SH3YL1,0,Not found,0.047405075554038834
+SLC5A6,22,"SODIUM-DEPENDENT MULTIVITAMIN TRANSPORTER DEFICIENCY, PERIPHERAL MOTOR NEUROPATHY, CHILDHOOD-ONSET, BIOTIN-RESPONSIVE, Genetic neurodegenerative disease",0.01698181174704838
+SMS,72,"INTELLECTUAL DEVELOPMENTAL DISORDER, X-LINKED, SYNDROMIC, SNYDER-ROBINSON TYPE, Intellectual Disability, Anxiety Disorders",0.01644139229272923
+SQLE,0,Not found,0.03292622740452833
+SRPK1,0,Not found,0.017439511566769816
+TACSTD2,42,"Corneal dystrophy, Lattice type 3, Hereditary corneal dystrophy, Corneal dystrophy",0.0006209558150446215
+TCIM,2,Liver carcinoma,0.023798708035946636
+TMEM147,11,"NEURODEVELOPMENTAL DISORDER WITH FACIAL DYSMORPHISM, ABSENT LANGUAGE, AND PSEUDO-PELGER-HUET ANOMALY, Non-specific syndromic intellectual disability, Severe intellectual disability (disorder)",0.004924152787171954
+TOMM7,2,GARG-MISHRA PROGEROID SYNDROME,0.004343650114781328
+TOP2A,133,"Liver carcinoma, Adenocarcinoma of lung (disorder), Mammary Neoplasms",0.020829025574333748
+TPD52,3,"Prostatic Neoplasms, Neoplasm Recurrence, Local",0.00031679195033695873
+TRAC,9,"IMMUNODEFICIENCY 7, Leukopenia, T-cell receptor alpha-beta-positive T-cell deficiency",0.042621040511568564
+TRAF4,1,Brain Injuries,0.04784966030782367
+TRAPPC3,0,Bardet-Biedl Syndrome,0.021945501711592597
+VOPP1,1,"Leukemia, Myelocytic, Acute",0.034421251000739006
+ZEB2,270,"Mowat-Wilson syndrome, Hirschsprung Disease, Intellectual Disability",0.03972106357899707
+ZNF562,0,Not found,0.030725165205364724

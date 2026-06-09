@@ -1,0 +1,9 @@
+sample_id,patch_input,patch_type,cluster_id,patch_indices_file,spot_count,target_label_count,target_label_density,is_valid,failure_reason,patch_indices_file_original
+TENX95,P1,Convex,22,patch_indices/TENX95_P1_Convex_indices.txt,321,218,0.6791277258566978,True,,C:\Users\MUCA\PycharmProjects\Paper3_v4\src_12\data\patch_inputs\TENX95\TENX95_P1_Convex_indices.txt
+TENX95,P1,Non-Convex,22,patch_indices/TENX95_P1_Non-Convex_indices.txt,237,207,0.8734177215189873,True,,C:\Users\MUCA\PycharmProjects\Paper3_v4\src_12\data\patch_inputs\TENX95\TENX95_P1_Non-Convex_indices.txt
+TENX95,P2,Convex,23,,414,229,0.5531400966183575,False,Dropped below epsilon_patch_purity after Convex closure,
+TENX95,P2,Non-Convex,23,patch_indices/TENX95_P2_Non-Convex_indices.txt,227,210,0.9251101321585903,True,,C:\Users\MUCA\PycharmProjects\Paper3_v4\src_12\data\patch_inputs\TENX95\TENX95_P2_Non-Convex_indices.txt
+TENX95,P3,Convex,29,,324,175,0.5401234567901234,False,Dropped below epsilon_patch_purity after Convex closure,
+TENX95,P3,Non-Convex,29,patch_indices/TENX95_P3_Non-Convex_indices.txt,172,161,0.936046511627907,True,,C:\Users\MUCA\PycharmProjects\Paper3_v4\src_12\data\patch_inputs\TENX95\TENX95_P3_Non-Convex_indices.txt
+TENX95,Pall,Convex,Pall,,8036,2403,0.29902936784469886,False,Pall Convex dropped below epsilon_patch_purity or empty,
+TENX95,Pall,Non-Convex,Pall,patch_indices/TENX95_Pall_Non-Convex_indices.txt,2403,2403,1.0,True,,C:\Users\MUCA\PycharmProjects\Paper3_v4\src_12\data\patch_inputs\TENX95\TENX95_Pall_Non-Convex_indices.txt

@@ -1,0 +1,9 @@
+sample_id,patch_input,patch_type,is_valid,selected_gene_count,selected_genes,final_region_size,greedy_coverage,patch_size,epsilon_gene_consistency,delta_discrimination,coverage_threshold,selected_gene_pubmed_values,selected_gene_pubmed_total,pubmed_supported_gene_count
+TENX95,P1,Convex,True,8,"KRT5, KRT14, MYH11, PTGDS, ADH1B, ADIPOQ, LPL, CCL8",163,0.508,321,0.5,0.3,0.5,KRT5:146; KRT14:138; MYH11:136; PTGDS:54; ADH1B:250; ADIPOQ:213; LPL:302; CCL8:142,1381,8
+TENX95,P1,Non-Convex,True,9,"KRT14, KRT5, PTGDS, MYH11, SFRP1, ADH1B, ADIPOQ, LTB, CCL8",120,0.506,237,0.5,0.3,0.5,KRT14:138; KRT5:146; PTGDS:54; MYH11:136; SFRP1:525; ADH1B:250; ADIPOQ:213; LTB:141; CCL8:142,1745,9
+TENX95,P2,Convex,False,0,,0,,0,,,,,0,0
+TENX95,P2,Non-Convex,True,10,"SFRP1, KIT, PTN, KRT14, KRT6B, KRT5, MMP12, CD79A, LTB, MS4A1",117,0.515,227,0.5,0.3,0.5,SFRP1:525; KIT:17006; PTN:283; KRT14:138; KRT6B:32; KRT5:146; MMP12:310; CD79A:151; LTB:141; MS4A1:66,18798,10
+TENX95,P3,Convex,False,0,,0,,0,,,,,0,0
+TENX95,P3,Non-Convex,True,7,"KRT6B, KRT5, KRT14, KIT, SFRP1, PTN, DST",116,0.674,172,0.5,0.3,0.5,KRT6B:32; KRT5:146; KRT14:138; KIT:17006; SFRP1:525; PTN:283; DST:307,18437,7
+TENX95,Pall,Convex,False,0,,0,,0,,,,,0,0
+TENX95,Pall,Non-Convex,True,5,"OPRPN, OXTR, SFRP1, PTN, MYH11",1219,0.507,2403,0.5,0.3,0.5,OPRPN:0; OXTR:44; SFRP1:525; PTN:283; MYH11:136,988,4

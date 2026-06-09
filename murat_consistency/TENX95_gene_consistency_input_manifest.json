@@ -1,0 +1,57 @@
+{
+  "sample_id": "TENX95",
+  "data_file": "TENX95_expression_matrix.csv",
+  "spot_indexing": "0-based spot indices, matching pandas DataFrame row index after reading TENX95_expression_matrix.csv",
+  "target_label": "Neoplastic",
+  "target_exact_label": "['Neoplastic']",
+  "patch_generation": {
+    "graph": "weighted kNN on x,y coordinates",
+    "n_neighbors": 6,
+    "target_target_edge_weight": 2.0,
+    "same_label_edge_weight": 1.0,
+    "different_label_edge_weight": 0.01,
+    "leiden_resolution": 0.5,
+    "random_state": 42,
+    "epsilon_patch_purity": 0.6,
+    "min_patch_size": 5,
+    "top_k_patches": 3,
+    "pall_mode": "all target-label spots"
+  },
+  "problem2_gene_consistency": {
+    "graph_type": "knn",
+    "graph_k": 6,
+    "epsilon_gene_consistency": 0.5,
+    "delta_discrimination": 0.3,
+    "coverage_threshold_Y": 0.5,
+    "consistency_method": "std",
+    "remove_control_genes": true,
+    "control_keywords": [
+      "BLANK",
+      "NegControl",
+      "Control"
+    ]
+  },
+  "file_counts": {
+    "spots": 11845,
+    "columns_total": 544,
+    "measured_gene_columns_total_excluding_x_y_labels": 541,
+    "problem2_default_gene_count_excluding_controls": 280,
+    "patch_files": 5
+  },
+  "label_counts": {
+    "['NA']": 4404,
+    "['Connective', 'Inflammatory']": 69,
+    "['Connective']": 4732,
+    "['Inflammatory']": 142,
+    "['Connective', 'Neoplastic']": 139,
+    "['Neoplastic']": 2257,
+    "['Epithelial']": 88,
+    "['Connective', 'Epithelial']": 6,
+    "['Connective', 'Inflammatory', 'Neoplastic']": 3,
+    "['Inflammatory', 'Neoplastic']": 1,
+    "['Connective', 'Dead', 'Inflammatory', 'Neoplastic']": 1,
+    "['Dead', 'Neoplastic']": 1,
+    "['Epithelial', 'Neoplastic']": 1,
+    "['Dead']": 1
+  }
+}

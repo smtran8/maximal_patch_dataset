@@ -213,3 +213,4 @@ hest_env/
 *.zip
 .DS_Store
 hest_new_env/.venv/
+*env

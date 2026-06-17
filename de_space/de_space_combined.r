@@ -58,8 +58,11 @@ run_despace_pipeline <- function(sample_name, significance_threshold = 0.001) {
         cat(paste0("Executing verified DESpace_test() for patch: ", p, " (", v, ") ...\n"))
         
         colData(spe)$current_target <- as.factor(colData(spe)[[target_column]])
-        
-        res <- DESpace_test(spe = spe, spatial_cluster = "current_target", verbose = FALSE)
+        #For Macbook, the older version will be DeSpace_test - keep the arguments same
+        #For Window - the PC, the newer version is just svg_test => Just updating syntax
+        # res <- DESpace::svg_test(spe = spe, cluster_col = "current_target", verbose = FALSE)
+
+        res <- DESpace_test(spe = spe, cluster_col = "current_target", verbose = FALSE)
         
         slot_names <- names(res)
         df_slot <- slot_names[grep("result|df|table", slot_names, ignore.case = TRUE)[1]]

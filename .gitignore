@@ -6,6 +6,7 @@ __pycache__/
 # C extensions
 *.so
 
+de_space/de_space_combined.r
 # Distribution / packaging
 .Python
 build/

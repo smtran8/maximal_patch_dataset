@@ -27,7 +27,7 @@ Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
 
  <br/> New task: Find research papers about methods of selecting genes from ST data (describe some possible diseases) - PubMed and Google Scholar
 
- July 14th - Run some new samples - Target another 10 samples + Retrieve the Master File for Professors
+ July 14th - Run some new samples - Target different samples + Retrieve the Master File for Professors
   <br/>
  Cancer: INT10 - Kidney and MEND162 - Prostate - Human
   <br/>

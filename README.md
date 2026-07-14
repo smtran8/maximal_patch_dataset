@@ -28,9 +28,9 @@ Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
  <br/> New task: Find research papers about methods of selecting genes from ST data (describe some possible diseases) - PubMed and Google Scholar
 
  July 14th - Run some new samples - Target another 10 samples + Retrieve the Master File for Professors
- Cancer: INT10 and INT11
- Diseased: MEND25 and MEND26
- Genetically Modified: NCBI806 and NCBI807
- Healthy: MEND123 and MEND124
- Treated: MISC13 and MISC14
- Tumor: MISC52 and MISC53
+ Cancer: INT10 - Kidney and MEND162 - Prostate - Human
+ Diseased: MEND25 - Heart - Mouse  
+ Genetically Modified: NCBI806 - Brain - Mouse
+ Healthy: MEND123 - Brain - Mouse and MEND96 - Bowel - Human
+ Treated: MISC13 - Lung - Human
+ Tumor: MISC52 - Human

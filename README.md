@@ -26,3 +26,5 @@ Breast Cancer - IDC - Visium HD: TENX161 and TENX162 <br/>
 Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
 
  <br/> New task: Find research papers about methods of selecting genes from ST data (describe some possible diseases) - PubMed and Google Scholar
+
+ July 14th - Run some new samples - Target another 10 samples + Retrieve the Master File for Professors

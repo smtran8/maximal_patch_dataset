@@ -32,7 +32,7 @@ Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
  Cancer: INT10 - Kidney and MEND162 - Prostate - Human
   <br/>
  Diseased: MEND25 - Heart - Mouse  
-  <br/>
+
  Genetically Modified: NCBI806 - Brain - Mouse
   <br/>
  Healthy: MEND123 - Brain - Mouse and MEND96 - Bowel - Human

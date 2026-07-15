@@ -38,4 +38,4 @@ Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
   <br/>
  Treated: MISC13 - Lung - Human
   <br/>
- Tumor: MISC52 - Human
+ Tumor: MISC52 - Bowel - Human

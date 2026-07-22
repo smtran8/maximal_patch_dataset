@@ -41,4 +41,4 @@ Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
  Tumor: MISC52 - Bowel - Human
 
 
- Continue 2 sections: Domain Identification and Spatially Variable Gene Selection
+ Continue 2 sections: Domain Identification and Spatially Variable Gene Selection. Create an ORCID ID

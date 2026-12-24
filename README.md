@@ -1,5 +1,6 @@
-Dataset storage for Research Paper: Maximal Common Patch Gene Set Problem - March 2026
-1. HEST-1K: https://huggingface.co/datasets/MahmoodLab/hest
+Dataset and Patch Generation processes used for Paper: SCOUT - Spatially Consistent Gene PrOgrams Under PhenoType Enrichment
+
+I) Reference Dataset: [HEST-1K](https://huggingface.co/datasets/MahmoodLab/hest) 
    - Data already had spatial coordinates and gene expression values; however, the labels need to be extracted through each nucleus classes that form a spatial spot.
    - Strategy: Even if they do not have label per spot, they DO have label per nucleus that creates that spot. Nucleus is stored inside folder cellvit_seq when download the input data.<br/>
    <br/>

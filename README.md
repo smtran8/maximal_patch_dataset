@@ -46,30 +46,4 @@ labels = adata.obs["labels"]
 
 We applied this procedure to all 1,276 samples (spatial transcriptomics profiles) in HEST-1k. Each output file is about 10–20 MB, and the labeled dataset is hosted on [Hugging Face](https://huggingface.co/datasets/smtran8/hest-1k-labeled).
 
-Tasks: Find cancer distribution, for example kindey or breast cancer => How many percent; for each type, decide whatever technology they are having. Check 8.1, 8.2, 8.3 => We think they are supposed to find patches => Check if they do have this?
 
-https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.community.louvain.louvain_communities.html
-
-April 19th Update: Run Leiden Algorithm + Convex Polygon algorithm on 10 samples in breast cancer. <br/>
-Breast Cancer - IDC - Spatial Transcriptomics (2016 method): SPA100 and SPA101 <br/>
-Breast Cancer - IDC - Visium: TENX 13 and TENX14 <br/>
-Breast Cancer - IDC - Visium HD: TENX161 and TENX162 <br/>
-Breast Cancer - IDC - Xenium: TENX191 and TENX192 <br/>
-
- <br/> New task: Find research papers about methods of selecting genes from ST data (describe some possible diseases) - PubMed and Google Scholar
-
- July 14th - Run some new samples - Target different samples + Retrieve the Master File for Professors
-  <br/>
- Cancer: INT10 - Kidney and MEND162 - Prostate - Human
-  <br/>
- Diseased: TENX164 - Lymphoid - Human   <br/>
- Genetically Modified: NCBI806 - Brain - Mouse
-  <br/>
- Healthy: MEND123 - Brain - Mouse and MEND96 - Bowel - Human
-  <br/>
- Treated: MISC13 - Lung - Human
-  <br/>
- Tumor: MISC52 - Bowel - Human
-
-
- Continue 2 sections: Domain Identification and Spatially Variable Gene Selection. Create an ORCID ID

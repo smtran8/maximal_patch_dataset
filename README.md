@@ -47,3 +47,6 @@ labels = adata.obs["labels"]
 We applied this procedure to all 1,276 samples (spatial transcriptomics profiles) in HEST-1k. Each output file is about 10–20 MB, and the labeled dataset is hosted on [Hugging Face](https://huggingface.co/datasets/smtran8/hest-1k-labeled).
 
 
+# Patches Generation
+
+

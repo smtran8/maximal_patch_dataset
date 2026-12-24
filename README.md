@@ -1,20 +1,50 @@
-Dataset and Patch Generation processes used for Paper: SCOUT - Spatially Consistent Gene PrOgrams Under PhenoType Enrichment
+# SCOUT: Spatially Consistent Gene Programs Under Phenotype Enrichment
 
-I) Reference Dataset: [HEST-1K](https://huggingface.co/datasets/MahmoodLab/hest) 
-   - Data already had spatial coordinates and gene expression values; however, the labels need to be extracted through each nucleus classes that form a spatial spot.
-   - Strategy: Even if they do not have label per spot, they DO have label per nucleus that creates that spot. Nucleus is stored inside folder cellvit_seq when download the input data.<br/>
-   <br/>
-   +Each nucelus is devided into 5 classes: Neoplastic Epithelial (Referred by the dataset as Neoplastic), Non-Neoplastic Epithelial (Referred by the dataset as Epithelial), Stromal (Referred by the dataset as Connective), Inflammatory (kept in dataset) and Necrotic (Referred as Dead in the dataset). As agreed, we would take one label per spot; so the label with the highest number of nucleus in a spot will become the label of that spot<br/>
-   <br/>
-   - In this dataset, each spatial spot is represented by a specific radius (call this r), calculated by nano-meters; r could vary based on the technology (Vissium, Xenium) for example <br/>
-   + Within a given radius, there would be a number of nucleus that form a spot => The label of nucleus should be the label of spots that we need. <br/>
-   + Therefore, for every spots in a sample, I take their spatial coordinates (x,y) and the given radius (r), I can easily find all the nuclei within that spot range, by setting their distance < radius. <br/>
-   + For a sample, my final output would be a .h5ad file that has spatial coordinates, gene expressions and lastly, another column with labels. To access this, simply use: <br/>
-   adata_out.obs['labels'] (#With adata_out being the file .h5ad)
-<br/>
-I repeat the same process for all 1276 samples (or ST profiles). However since for each sample the final output would be around 10-20MB, I have to use Hugging Face to store the dataset. It can be accessed at: <br/>
+This repository contains the code used to build the datasets and generate the patches for SCOUT.
 
-https://huggingface.co/datasets/smtran8/hest-1k-labeled
+**Labeled dataset:** [smtran8/hest-1k-labeled](https://huggingface.co/datasets/smtran8/hest-1k-labeled)
+# Overview
+
+We derive spot-level cell-type labels for [HEST-1k](https://huggingface.co/datasets/MahmoodLab/hest). The source data provides spatial coordinates and gene expression for each spot, along with a class for each segmented nucleus, but no spot-level labels. We assign each spot the majority class of the nuclei it contains.
+
+## Nucleus Classes
+
+Nucleus segmentations are provided in the `cellvit_seg` directory of HEST-1k.
+
+| Classes used by SCOUT| Name in HEST-1k |
+|---|---|
+| Neoplastic epithelial | Neoplastic |
+| Non-neoplastic epithelial | Epithelial |
+| Stromal | Connective |
+| Inflammatory | Inflammatory |
+| Necrotic | Dead |
+
+## Labeling Procedure
+
+For each spot with center coordinates (x, y) and radius r:
+
+1. Identify all nuclei whose distance from the spot center is less than r.
+2. Count these nuclei by class.
+3. Assign the most frequent class as the spot label.
+
+The radius r depends on the profiling technology (e.g., Visium or Xenium).
+
+In case of ties by classes, we take all classes that share the highest count.
+
+## Output Format
+
+Each sample is saved as an `.h5ad` file containing spatial coordinates, gene expression values and spot labels:
+
+```python
+import scanpy as sc
+
+adata = sc.read_h5ad("path/to/sample.h5ad")
+labels = adata.obs["labels"]
+```
+
+## Data Availability
+
+We applied this procedure to all 1,276 samples (spatial transcriptomics profiles) in HEST-1k. Each output file is about 10–20 MB, and the labeled dataset is hosted on [Hugging Face](https://huggingface.co/datasets/smtran8/hest-1k-labeled).
 
 Tasks: Find cancer distribution, for example kindey or breast cancer => How many percent; for each type, decide whatever technology they are having. Check 8.1, 8.2, 8.3 => We think they are supposed to find patches => Check if they do have this?
 

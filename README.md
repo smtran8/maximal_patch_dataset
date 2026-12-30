@@ -49,4 +49,40 @@ We applied this procedure to all 1,276 samples (spatial transcriptomics profiles
 
 # Patches Generation
 
+## Phenotype-Weighted Spatial Graph
+
+We build a k-nearest-neighbor (kNN) graph $`G = (V, E)`$ from the spatial coordinates, where each node is a spot. Each edge is weighted by the phenotype labels of the two spots it connects:
+
+| Edge type | Condition | Weight |
+|---|---|---|
+| Target–target | Both spots have the target label | 2.0 |
+| Same non-target | Both spots share a label other than the target | 1.0 |
+| Boundary | The spots have different labels | 0.01 |
+
+This scheme favors grouping target spots together and discourages communities from crossing phenotype boundaries.
+
+## Community Detection and Patch Selection
+
+We apply Leiden community detection to the weighted graph to obtain candidate spatial communities. Let $`V_t \subseteq V`$ be the set of spots with the target label. For a candidate community $`Q \subseteq V`$, the target-phenotype enrichment is
+
+```math
+\eta(Q) = \frac{\lvert Q \cap V_t \rvert}{\lvert Q \rvert}
+```
+
+A community is retained as a phenotype-enriched patch if it satisfies both criteria:
+
+1. Its enrichment $`\eta(Q)`$ is at least a prescribed threshold.
+2. It contains at least a minimum number of spots.
+
+The retained patches are denoted $`P_1, P_2, \ldots`$ in decreasing order of size, so $`P_i`$ is the $`i`$-th largest patch.
+
+## All-Target Patch
+
+We also construct a patch containing every target-labeled spot:
+
+```math
+P_{\text{all}} = V_t
+```
+
+The localized patches $`P_i`$ evaluate gene programs within individual phenotype-enriched tissue regions, whereas $`P_{\text{all}}`$ evaluates common support across the complete target-labeled population.
 

@@ -4,7 +4,7 @@ This repository contains the code used to build the datasets and generate the pa
 
 **Labeled dataset:** [smtran8/hest-1k-labeled](https://huggingface.co/datasets/smtran8/hest-1k-labeled)
 # Overview
-[HEST-1k](https://huggingface.co/datasets/MahmoodLab/hest) is a public collection of spatial transcriptomics profiles from human and mouse tissue, curated by the Mahmood Lab ([Jaume et al., NeurIPS 2024](https://arxiv.org/abs/2406.16192)). It contains 1,276 samples, each paired with an aligned H&E-stained whole-slide image and metadata. The full list of samples, with organ, technology and disease annotations, is available in the [metadata file](https://huggingface.co/datasets/MahmoodLab/hest/blob/main/HEST_v1_3_0.csv).
+In this paper, we use the Spatial Transcriptomics dataset HEST-1k. [HEST-1k](https://huggingface.co/datasets/MahmoodLab/hest) is a public collection of spatial transcriptomics profiles from human and mouse tissue, curated by the Mahmood Lab ([Jaume et al., NeurIPS 2024](https://arxiv.org/abs/2406.16192)). It contains 1,276 samples, each paired with an aligned H&E-stained whole-slide image and metadata. The full list of samples, with organ, technology and disease annotations, is available in the [metadata file](https://huggingface.co/datasets/MahmoodLab/hest/blob/main/HEST_v1_3_0.csv).
 
 The source data provides spatial coordinates and gene expression for each spot, along with a class for each segmented nucleus, but no spot-level labels. We derive these labels by assigning each spot the majority class of the nuclei it contains.
 

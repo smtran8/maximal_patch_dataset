@@ -86,3 +86,24 @@ P_{\text{all}} = V_t
 
 The localized patches $`P_i`$ evaluate gene programs within individual phenotype-enriched tissue regions, whereas $`P_{\text{all}}`$ evaluates common support across the complete target-labeled population.
 
+## Additional Patch Geometries
+
+Each localized patch $`P_j`$ is evaluated under two geometries.
+
+**Non-convex (NC).** The original community membership:
+
+```math
+P_j^{\mathrm{NC}} = P_j
+```
+
+**Convex (C).** All spots that lie within the convex hull of the original patch:
+
+```math
+\tilde{P}_j^{\mathrm{C}} = \left\{ i \in V : c_i \in \mathrm{ConvHull}\{ c_u : u \in P_j^{\mathrm{NC}} \} \right\}
+```
+
+where $`c_i`$ denotes the spatial coordinates of spot $`i`$.
+
+Because convex expansion may introduce non-target spots, we recompute the target-phenotype enrichment after expansion. We retain the convex patch, $`P_j^{\mathrm{C}} = \tilde{P}_j^{\mathrm{C}}`$, only if it still satisfies the enrichment threshold. Otherwise, the convex configuration is marked as not applicable.
+
+No convex variant is constructed for $`P_{\text{all}}`$, since it represents all target-labeled spots independently of their geometry.
